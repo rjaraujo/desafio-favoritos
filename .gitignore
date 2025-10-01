@@ -1,0 +1,31 @@
+# Maven
+/target/
+pom.xml.tag
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+/bin/
+
+# Logs
+*.log
+*.log.*
+*.trace
+
+# IDE
+.idea/
+.vscode/
+*.iml
+.settings/
+.classpath
+.project
+/out/
+
+# Spring Boot
+/build/
+/classes/
+/docker/
+/tmp/
+
+# Eclipse M2E
+.m2/
